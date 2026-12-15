@@ -83,6 +83,7 @@ p { margin: 0; } a { color: var(--navy); } button { font: inherit; color: inheri
 .steps > li { padding: 22px 24px; display: grid; gap: 10px; align-content: start; }
 .steps .n { width: 50px; height: 50px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
 .steps b { font-size: 1.4rem; line-height: 1.2; } .steps span { color: var(--navy-2); font-size: 1.05rem; }
+.steps a { color: var(--navy); font-weight: 700; text-decoration-color: #7C4DFF; text-underline-offset: 3px; }
 .steps ul { margin: 0; padding-left: 1.2em; color: var(--navy-2); font-size: 1.05rem; } .steps li li { margin-bottom: 4px; }
 .bands { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-weight: 800; }
 .bands i { font-style: normal; padding: 3px 10px; border-radius: 999px; background: #fff; border: 2px solid var(--c); font-size: .95rem; } .bands em { font-style: normal; color: var(--muted); }
@@ -177,17 +178,17 @@ body.isfull #bar .home { visibility: hidden; }
   <section class="slide" data-t="The task" data-sec="1">
     <h2>Connecting the dots: the task<button type="button" class="help" data-help="connect_task" aria-label="What is this?">?</button></h2>
     <ol class="steps">
-      <li class="glass"><span class="n">1</span><b>Choose a focus</b><span>As a subject team, choose ONE important skill, concept or strand that grows from K to 12.</span>
-        <ul><li>ELA and Math: Common Core (CCSS)</li><li>Science: AERO (K-5) and NGSS (6-12)</li><li>Social Studies: your subject standards</li></ul></li>
+      <li class="glass"><span class="n">1</span><b>Choose a focus</b><span>Start with <strong>one of your own focus standards</strong> from your grade. Move down the grade bands to find the key prerequisite standards, and up to find the standards that follow.</span>
+        <ul><li>ELA: <a href="https://www.thecorestandards.org/ELA-Literacy/" target="_blank" rel="noopener">Common Core (CCSS)</a></li><li>Math: <a href="https://www.thecorestandards.org/Math/" target="_blank" rel="noopener">Common Core (CCSS)</a></li><li>Science: <a href="http://www.projectaero.org/AERO-NGSS/K-5.pdf" target="_blank" rel="noopener">AERO</a> (K-5), <a href="https://www.nextgenscience.org/search-standards" target="_blank" rel="noopener">NGSS</a> (6-12)</li><li>Social Studies: <a href="http://www.projectaero.org/aero_standards/socialstudies/socialstudies.pdf" target="_blank" rel="noopener">AERO</a> (K-5), <a href="https://dpi.wi.gov/sites/default/files/imce/standards/pdf/2018_WI_Social_Studies_Standards.pdf" target="_blank" rel="noopener">Wisconsin</a> (6-12)</li></ul></li>
       <li class="glass"><span class="n">2</span><b>Map the progression</b><span>What should students know and be able to do in each grade band?</span>
         <div class="bands"><i style="--c:#80BC00">K-2</i><em>&rsaquo;</em><i style="--c:#5d8a00">3-5</i><em>&rsaquo;</em><i style="--c:#3099BE">6-8</i><em>&rsaquo;</em><i style="--c:#CB0068">9-12</i></div></li>
       <li class="glass"><span class="n">3</span><b>Connect the learning</b><span>Answer the four questions on the worksheet together and agree on ONE action your team can take.</span></li>
     </ol>
     <div class="checks"><b>Check for</b>
-      <div><strong>Prior learning</strong>What should students already know?</div>
+      <div><strong>Prior learning</strong>What should students already know before moving to the next grade band?</div>
       <div><strong>Increasing complexity</strong>How does the skill grow harder?</div>
       <div><strong>Gaps and overlaps</strong>Anything missing or repeated?</div>
-      <div><strong>Next steps</strong>What prepares students for the next band?</div>
+      <div><strong>Next steps</strong>What do students need to learn now to be prepared for the next stage?</div>
     </div>
   </section>
 
