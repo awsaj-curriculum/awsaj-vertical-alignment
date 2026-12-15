@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connecting the Dots: K-12 Vertical Alignment Activity (worksheet)</title>
+<link rel="icon" href="awsaj-symbol.svg" type="image/svg+xml">
+<meta name="description" content="Awsaj K-12 Vertical Alignment, Part 3: Connecting the Dots. Printable team worksheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #101846; --navy-2: #3B4268; --muted: #5A6080; --line: #C9CFDB; --rule: #9AA2B8; --brand: #024638;
+  --cta: #B5DF00; --k2: #80BC00; --g35: #5d8a00; --g68: #3099BE; --g912: #CB0068;
+  --font: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font); color: var(--navy); font-size: 10.5pt; line-height: 1.35; background: #E9ECF3; }
+p { margin: 0; }
+h1, h2, h3 { margin: 0; line-height: 1.1; font-weight: 800; }
+
+/* toolbar (screen only) */
+.toolbar { position: sticky; top: 0; z-index: 5; display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;
+  padding: 12px 16px; background: rgba(255,255,255,.85); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+.btn { border: 1.5px solid var(--navy); background: #fff; color: var(--navy); border-radius: 999px; padding: 8px 20px; font: 700 15px var(--font);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
+.btn:hover { background: #F3F4F8; }
+.btn.cta { background: var(--cta); border-color: var(--cta); } .btn.cta:hover { background: #A6CF00; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+/* sheet */
+.page { width: 210mm; min-height: 297mm; margin: 20px auto; padding: 12mm; background: #fff; border-radius: 6px;
+  box-shadow: 0 18px 40px -24px rgba(16,24,70,.45); display: flex; flex-direction: column; gap: 3.2mm; }
+
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 6mm; border-bottom: 3px solid var(--cta); padding-bottom: 3.5mm; }
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand img { width: 30px; height: 30px; }
+.brand span { font-variant: small-caps; font-weight: 700; letter-spacing: .08em; font-size: 11pt; color: var(--navy-2); }
+.head h1 { font-size: 22pt; letter-spacing: -.01em; margin-top: 2mm; }
+.head .sub { font-size: 12pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--navy-2); margin-top: 1mm; }
+.route { display: flex; align-items: center; gap: 4px; font-weight: 800; font-size: 10pt; margin-top: 2mm; white-space: nowrap; }
+.route i { font-style: normal; padding: 2px 9px; border-radius: 999px; border: 2px solid var(--c); background: #fff; }
+.route em { font-style: normal; color: var(--muted); }
+
+.purpose { display: flex; gap: 10px; align-items: stretch; background: #F3F6E6; border-left: 5px solid var(--cta); border-radius: 6px; padding: 3mm 4mm; }
+.purpose b { font-size: 9pt; letter-spacing: .14em; color: var(--brand); padding-right: 10px; border-right: 1.5px solid var(--rule); align-self: center; }
+
+.fill-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+.fill { display: flex; align-items: flex-end; gap: 8px; }
+.fill b, .label { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; white-space: nowrap; }
+.fill .ln { flex: 1; border-bottom: 1.2px solid var(--rule); height: 7mm; }
+
+section { break-inside: avoid; page-break-inside: avoid; display: flex; flex-direction: column; gap: 2.5mm; }
+.sec-h { display: flex; align-items: center; gap: 10px; border-bottom: 1.5px solid var(--brand); padding-bottom: 1.5mm; }
+.num { display: inline-grid; place-items: center; min-width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 800; font-size: 11pt; }
+.sec-h h2 { font-size: 15pt; color: var(--brand); }
+.intro { color: var(--navy-2); }
+
+.stds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+.stds div { border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 6px; padding: 2mm 3mm; font-size: 9.5pt; color: var(--navy-2); }
+.stds b { display: block; font-size: 9pt; letter-spacing: .1em; color: var(--navy); }
+
+.lines { display: flex; flex-direction: column; }
+.lines span { display: block; height: 8mm; border-bottom: 1.2px solid var(--rule); }
+.q { display: flex; flex-direction: column; gap: 0; break-inside: avoid; }
+.q > b { font-size: 10.5pt; }
+
+table.prog { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.prog th { background: var(--navy); color: #fff; font-size: 8.5pt; letter-spacing: .1em; text-transform: uppercase; text-align: left; padding: 2mm 3mm; border: 1px solid var(--navy); }
+table.prog th:first-child { width: 24mm; }
+table.prog td { border: 1px solid var(--line); height: 27mm; vertical-align: top; padding: 2mm 3mm; }
+table.prog td.band { font-weight: 800; font-size: 13pt; border-left: 6px solid var(--c); background: #FAFBFD; vertical-align: middle; }
+table.prog tr { break-inside: avoid; }
+
+.connect h2 { font-size: 15pt; letter-spacing: .02em; text-transform: uppercase; color: var(--brand); }
+.check { border: 1.5px solid var(--brand); border-radius: 8px; padding: 3mm 4mm; background: #F7FAF1; }
+.check > b { display: block; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); margin-bottom: 1.5mm; }
+.check ul { margin: 0; padding-left: 1.2em; display: grid; gap: 1mm; }
+
+.share { display: flex; gap: 10px; align-items: center; background: var(--navy); color: #fff; border-radius: 8px; padding: 3mm 4mm; }
+.share b { color: var(--cta); letter-spacing: .12em; font-size: 10pt; padding-right: 10px; border-right: 1.5px solid rgba(255,255,255,.4); white-space: nowrap; }
+
+.closing { margin-top: auto; text-align: center; font-weight: 800; font-size: 13pt; letter-spacing: .06em; text-transform: uppercase; color: var(--navy);
+  border-top: 3px solid var(--cta); padding-top: 3.5mm; }
+
+@page { size: A4 portrait; margin: 12mm; }
+@media print {
+  body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .toolbar { display: none !important; }
+  .page { width: auto; min-height: 0; height: auto; margin: 0; padding: 0; border-radius: 0; box-shadow: none; }
+  .page + .page { break-before: page; page-break-before: always; }
+  .closing { margin-top: 4mm; }
+}
+@media screen and (max-width: 840px) {
+  .page { width: auto; min-height: 0; margin: 12px; padding: 18px; }
+  .stds { grid-template-columns: repeat(2, 1fr); }
+  .fill-row { grid-template-columns: 1fr; }
+  .head { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button class="btn cta" type="button" onclick="window.print()">Print this worksheet</button>
+  <a class="btn" href="connecting.html#s=5">Back to the slides</a>
+</div>
+
+<main>
+<div class="page">
+  <header class="head">
+    <div>
+      <div class="brand"><img src="awsaj-symbol.svg" alt=""><span>Awsaj Academy</span></div>
+      <h1>Connecting the Dots</h1>
+      <p class="sub">K-12 Vertical Alignment Activity</p>
+    </div>
+    <div class="route" aria-label="K-2, then 3-5, then 6-8, then 9-12">
+      <i style="--c:var(--k2)">K-2</i><em>›</em><i style="--c:var(--g35)">3-5</i><em>›</em><i style="--c:var(--g68)">6-8</i><em>›</em><i style="--c:var(--g912)">9-12</i>
+    </div>
+  </header>
+
+  <div class="purpose">
+    <b>PURPOSE</b>
+    <p>Work with your subject team to select one important skill or strand and map how learning builds from Kindergarten through Grade 12. Focus on the progression, not just what is taught in each grade.</p>
+  </div>
+
+  <div class="fill-row">
+    <div class="fill"><b>Subject area:</b><span class="ln"></span></div>
+    <div class="fill"><b>Team members:</b><span class="ln"></span></div>
+  </div>
+
+  <section>
+    <div class="sec-h"><span class="num">01</span><h2>Choose a Focus</h2></div>
+    <p class="intro">As a team, select ONE important skill, concept, or strand that students develop throughout K-12. Use the relevant curriculum standards as your starting point.</p>
+    <div class="stds">
+      <div style="--c:var(--k2)"><b>ELA</b>Common Core (CCSS)</div>
+      <div style="--c:var(--g68)"><b>MATH</b>Common Core (CCSS)</div>
+      <div style="--c:var(--g35)"><b>SCIENCE</b>AERO (K-5) and NGSS (6-12)</div>
+      <div style="--c:var(--g912)"><b>SOCIAL STUDIES</b>Subject-area standards</div>
+    </div>
+    <div class="q">
+      <b>Selected strand:</b>
+      <div class="lines"><span></span></div>
+    </div>
+    <div class="q">
+      <b>Standard(s) and reference code(s):</b>
+      <div class="lines"><span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-h"><span class="num">02</span><h2>Map the Learning Progression</h2></div>
+    <p class="intro">Work together to identify what students should know and be able to do at each stage. Refer to the standards across grade levels.</p>
+    <table class="prog">
+      <thead>
+        <tr><th>Grade band</th><th>What should students know and be able to do?</th><th>Key skills / concepts developed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="band" style="--c:var(--k2)">K-2</td><td></td><td></td></tr>
+        <tr><td class="band" style="--c:var(--g35)">3-5</td><td></td><td></td></tr>
+        <tr><td class="band" style="--c:var(--g68)">6-8</td><td></td><td></td></tr>
+        <tr><td class="band" style="--c:var(--g912)">9-12</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+<div class="page">
+  <section class="connect">
+    <h2>Make the Connections</h2>
+    <p class="intro">Look across the grade bands. What patterns do you notice?</p>
+    <div class="check">
+      <b>As you review your progression, check for:</b>
+      <ul>
+        <li><strong>Prior learning:</strong> What should students already know before moving to the next grade band?</li>
+        <li><strong>Increasing complexity:</strong> How does the skill develop and become more challenging?</li>
+        <li><strong>Gaps and overlaps:</strong> Are any important skills missing or unnecessarily repeated?</li>
+        <li><strong>Next steps:</strong> What do students need to learn now to be prepared for the next stage?</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-h"><span class="num">03</span><h2>Connect the Learning</h2></div>
+    <p class="intro">Discuss as a team and record your key observations.</p>
+    <div class="q"><b>1. Where do you see the strongest connections between grade levels?</b><div class="lines"><span></span><span></span></div></div>
+    <div class="q"><b>2. Are there any gaps, overlaps, or skills that need greater attention?</b><div class="lines"><span></span><span></span></div></div>
+    <div class="q"><b>3. What should teachers know about what students have learned before their grade level, and what they will need to learn next?</b><div class="lines"><span></span><span></span></div></div>
+    <div class="q"><b>4. Identify ONE action your team can take to strengthen vertical alignment.</b><div class="lines"><span></span><span></span></div></div>
+  </section>
+
+  <section>
+    <div class="share"><b>SHARING &amp; NEXT STEPS</b><p>Be ready to share your team's learning progression with the larger group.</p></div>
+    <div class="q"><b>Our biggest takeaway:</b><div class="lines"><span></span><span></span></div></div>
+    <div class="q"><b>One area we need to revisit or strengthen:</b><div class="lines"><span></span><span></span></div></div>
+  </section>
+
+  <p class="closing">Vertical alignment is about building learning<br>one grade level at a time.</p>
+</div>
+</main>
+
+</body>
+</html>

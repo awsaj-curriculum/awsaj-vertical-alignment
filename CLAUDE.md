@@ -97,6 +97,9 @@ Needs the PIN (Tim): `check_pin` checks it in the database first. Never reads `a
 ## Landing page
 Tim, Nov 2026 (rating done): a plain visit to the site (no ?query, no #hash) opens a landing page in index.html (`#landing`, Part 2 look: four-colour wash, navy, frosted cards) with "Part 1: The Data" (`./?open=view%3Dheatmap`, the full site as the committee) and "Part 2: Our Standards" (`journey.html`; was "Our Findings", Tim Nov 2026), plus a small link to the team rating page (`./?rate=1`). Every link with an address (team links, ?grade=, ?open=, #view=) skips it. `html.on-landing` hides the rest of the page; help key `landing`. Part 2's back button is "Home" (`./`).
 
+## Part 3: Connecting the Dots (connecting.html)
+Tim, 15 Dec 2026 meeting: `site/connecting.html`, a standalone 7-slide presentation in the landing / Part 2 look (title, welcome and purpose with the 5/30/10 agenda, the task in three steps with the four "check for" points, the ELA grammar and punctuation example K-2 to 9-12, work time with a 30-minute timer and links to the worksheet, the staff Google Doc and learningmaps.html, sharing and next steps (alignment handed to teachers in January), the closing question). Keys, clicker, click to advance, full screen (own tab inside the Google Site), `#s=N` keeps the slide. Printable A4 worksheet: `site/connecting-worksheet.html`. Landing card "Part 3", committee tab link, help keys `part3` and `connect*` in help.js. Presenters named on the title slide at Tim's request.
+
 ## Part 2: data walkthrough (journey.html)
 NEW DIRECTION (Tim, 16 Nov 2026; replaces the grade-to-grade review below): no comparison between grades. End products: (1) each
 grade picks focus standards, at least 1/4 of its library (every lettered part counted, rounded up) with no upper goal: "you can choose more" (Tim; some lists are short, e.g. Grade 12 Social Studies has 5 standards); (2) those
