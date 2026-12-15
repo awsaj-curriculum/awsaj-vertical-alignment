@@ -60,6 +60,8 @@ section { break-inside: avoid; page-break-inside: avoid; display: flex; flex-dir
 
 .stds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
 .stds div { border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 6px; padding: 2mm 3mm; font-size: 9.5pt; color: var(--navy-2); }
+.stds a { color: var(--navy); font-weight: 600; }
+.linknote { margin: 1.5mm 0 0; font-size: 8.5pt; color: var(--navy-2); font-style: italic; }
 .stds b { display: block; font-size: 9pt; letter-spacing: .1em; color: var(--navy); }
 
 .lines { display: flex; flex-direction: column; }
@@ -133,13 +135,14 @@ table.prog tr { break-inside: avoid; }
 
   <section>
     <div class="sec-h"><span class="num">01</span><h2>Choose a Focus</h2></div>
-    <p class="intro">As a team, select ONE important skill, concept, or strand that students develop throughout K-12. Use the relevant curriculum standards as your starting point.</p>
+    <p class="intro">As a team, select ONE important skill, concept, or strand that students develop throughout K-12. <b>Start with one of your own focus standards from your grade level.</b> Then move down the grade bands to find the key prerequisite standards (<b>Prior learning:</b> What should students already know?) and up the grade bands to find the standards that follow (<b>Next steps:</b> What do students need to learn now to be prepared for the next stage?). Use the relevant curriculum standards below.</p>
     <div class="stds">
-      <div style="--c:var(--k2)"><b>ELA</b>Common Core (CCSS)</div>
-      <div style="--c:var(--g68)"><b>MATH</b>Common Core (CCSS)</div>
-      <div style="--c:var(--g35)"><b>SCIENCE</b>AERO (K-5) and NGSS (6-12)</div>
-      <div style="--c:var(--g912)"><b>SOCIAL STUDIES</b>Subject-area standards</div>
+      <div style="--c:var(--k2)"><b>ELA</b>K-12: <a href="https://www.thecorestandards.org/ELA-Literacy/" target="_blank" rel="noopener">Common Core (CCSS)</a></div>
+      <div style="--c:var(--g68)"><b>MATH</b>K-12: <a href="https://www.thecorestandards.org/Math/" target="_blank" rel="noopener">Common Core (CCSS)</a></div>
+      <div style="--c:var(--g35)"><b>SCIENCE</b>K-5: <a href="http://www.projectaero.org/AERO-NGSS/K-5.pdf" target="_blank" rel="noopener">AERO Science</a><br>6-12: <a href="https://www.nextgenscience.org/search-standards" target="_blank" rel="noopener">NGSS</a></div>
+      <div style="--c:var(--g912)"><b>SOCIAL STUDIES</b>K-5: <a href="http://www.projectaero.org/aero_standards/socialstudies/socialstudies.pdf" target="_blank" rel="noopener">AERO Social Studies</a><br>6-12: <a href="https://dpi.wi.gov/sites/default/files/imce/standards/pdf/2018_WI_Social_Studies_Standards.pdf" target="_blank" rel="noopener">Wisconsin Social Studies</a></div>
     </div>
+    <p class="linknote">The standards are linked in the online copy of this worksheet (Part 3 on the Vertical Alignment site).</p>
     <div class="q">
       <b>Selected strand:</b>
       <div class="lines"><span></span></div>
